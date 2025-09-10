@@ -4,7 +4,7 @@ init(autoreset=True)
 def penjumlahan(*args):
     """Menjumlahkan semua angka"""
     return sum(args)
-2
+
 def pengurangan(*args):
     """Mengurangkan angka secara berurutan"""
     hasil = args[0]
